@@ -2,12 +2,32 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/nickname-gen/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-    <title>あだ名ジェネレーター</title>
+    <title>あだ名メーカー | えぐしゅぎ ラボ</title>
+    <!-- OGP -->
+    <meta property="og:title" content="あだ名メーカー | えぐしゅぎ ラボ" />
+    <meta property="og:description" content="名前からあだ名を自動生成！面白いあだ名が見つかる" />
+    <meta property="og:image" content="/nickname-gen/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="あだ名メーカー | えぐしゅぎ ラボ" />
+    <meta name="twitter:description" content="名前からあだ名を自動生成！面白いあだ名が見つかる" />
+    <meta name="twitter:image" content="/nickname-gen/og-image.png" />
+    <meta name="description" content="名前からあだ名を自動生成！面白いあだ名が見つかる" />
+    <!-- PWA -->
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="manifest" href="/nickname-gen/manifest.json" />
+    <link rel="apple-touch-icon" href="/nickname-gen/icon-192.png" />
+    <link rel="icon" href="/nickname-gen/icon-192.png" type="image/png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- サービスワーカー登録 -->
+    <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/nickname-gen/sw.js')}</script>
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_CF_ANALYTICS_TOKEN"}'></script>
   </body>
 </html>
